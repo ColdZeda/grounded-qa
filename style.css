@@ -34,3 +34,14 @@ footer{border-top:1px solid var(--line);color:var(--muted);padding:14px 0 26px;f
 @media(max-width:800px){.wrap{width:calc(100% - 40px)}.hero{gap:28px}.section-head{display:block}.shots{gap:8px}.shot>a{height:142px}.results{gap:20px}}
 @media(max-width:640px){.wrap{width:calc(100% - 30px)}.mast{min-height:52px}.mast nav{gap:10px;font-size:12px}.wordmark{font-size:18px}.hero{grid-template-columns:1fr;gap:16px;padding:24px 0}.hero h1{font-size:clamp(32px,8vw,48px)}.hero h1 br{display:none}.intro{font-size:15px;margin:8px 0 13px}.hero-card{padding:15px 18px}.big-number{font-size:40px;margin-top:4px}.mini-bars{display:none}.hero-card p{margin-bottom:3px}.record,.eyebrow{font-size:12px}.block{padding:23px 0}.case,.order-actions,.ledger{padding:14px}.case h3{font-size:20px}.process{grid-template-columns:1fr 1fr}.process li{padding:10px}.process li:nth-child(3){border-left:0}.process li:nth-child(n+3){border-top:1px solid var(--line)}.process li+li::before{display:none}.results,.order-play{grid-template-columns:1fr}.order-actions{border-right:0;border-bottom:1px solid var(--line)}.shots{grid-template-columns:1fr}.shot{display:grid;grid-template-columns:.9fr 1.1fr}.shot>a{height:100%;min-height:128px;max-height:160px}.shot figcaption{padding:10px}.buttons button,.picker a{padding:8px 10px}.counts b{font-size:30px}.results{padding:15px;gap:12px}.chart>div{font-size:13px}.steps{font-size:13px}}
 @media(max-width:370px){.mast nav{gap:7px;font-size:11px}.wordmark{font-size:16px}.counts div+div{padding-left:8px}}
+
+.feishu-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.feishu-shots .shot { display: flex; flex-direction: column; }
+.feishu-shots .shot > a { height: 265px; min-height: 0; max-height: none; padding: 10px; }
+.feishu-shots .shot img { width: auto; height: 100%; max-width: 100%; object-fit: contain; }
+.feishu-shots .shot figcaption { padding: 14px 18px; }
+@media (max-width: 640px) {
+  .feishu-shots { grid-template-columns: 1fr; }
+  .feishu-shots .shot > a { height: auto; }
+  .feishu-shots .shot img { width: 100%; height: auto; }
+}
